@@ -1,0 +1,28 @@
+{
+  "short_name": "ProxyLedger",
+  "name": "ProxyLedger Personal Proxy Accounting",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#090D16",
+  "theme_color": "#6C5CE7",
+  "display": "standalone",
+  "orientation": "portrait-primary"
+}
